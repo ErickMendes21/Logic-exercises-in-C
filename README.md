@@ -2,7 +2,7 @@
 
 *Programming Logic Exercises in C*
 
-This repository contains solutions to various programming logic exercises using the C++ language. All exercises were taken from the Beecrowd platform, which provides a wide range of challenges to improve algorithmic thinking and coding skills.
+This repository contains solutions to various programming logic exercises using the C language. All exercises were taken from the Beecrowd platform, which provides a wide range of challenges to improve algorithmic thinking and coding skills.
 
 **About**
 
@@ -27,4 +27,5 @@ The complete solution written in C
 This project is open for educational purposes and personal learning.
 
 My Beecrowd: https://judge.beecrowd.com/pt/profile/1036040
+
 
